@@ -5,9 +5,11 @@ authors:
 - Zhen Huang
 - Jie Shen
 - Yiming Yao
-date: '2020-01-01'
+date: '2020-12-01'
 publishDate: '2026-09-06T23:37:47.044058Z'
+doi: "10.1016/j.istruc.2020.08.063"
+corresponding: "Zhen Huang"
 publication_types:
-- paper-conference
+- article-journal
 publication: '*Structures*'
 ---

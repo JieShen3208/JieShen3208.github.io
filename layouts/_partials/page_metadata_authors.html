@@ -8,19 +8,12 @@
   {{- end -}}
 
   {{ range $index, $raw := $authors }}
-    {{- $slug := $raw | urlize -}}
-    {{- $profile := partial "functions/get_author_profile" (dict "slug" $slug "title" $raw) -}}
-    {{- $termPage := site.GetPage (printf "/authors/%s" $slug) -}}
-    {{- $display := $profile.title | default $raw -}}
     {{- $highlight_name := in (slice "me" "jie shen" "shen, jie") (lower (strings.TrimSpace $raw)) -}}
 
     {{- if gt $index 0 }}, {{ end -}}
     <span {{ if $highlight_name }}class="font-bold"{{end}}>
-      {{- if $termPage -}}
-        <a href="{{ $termPage.RelPermalink }}">{{ $display }}</a>
-      {{- else -}}
-        {{ $display }}
-      {{- end -}}
+      {{- if eq $raw "me" }}Jie Shen{{ else }}{{ $raw }}{{ end -}}
+      {{- if eq $.Params.corresponding $raw }}<sup class="cor-star" title="Corresponding author" aria-label="Corresponding author">*</sup>{{ end -}}
     </span>
     {{- if isset $.Params "author_notes" -}}
       {{- with (index $.Params.author_notes $index) -}}

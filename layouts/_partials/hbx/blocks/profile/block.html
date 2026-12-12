@@ -1,0 +1,30 @@
+{{ $me := index site.Data.authors .wcBlock.content.username }}
+<div class="academic-container js-profile">
+  <div class="js-intro">
+    {{ partial "academic/section-heading.html" (dict "primary" true "title" "Welcome" "path" "experience/" "label" "More about me") }}
+    <div class="js-label">Structural Engineering &amp; Earthquake Engineering</div>
+    {{ $me.bio | markdownify }}
+  </div>
+  {{ partial "academic/section-heading.html" (dict "title" "Research Highlights" "path" "research/" "label" "Explore research") }}
+  <div class="js-topics">
+    {{ range $i, $topic := site.Data.topics }}
+    <a href="/research/#{{ .id }}">
+      <svg viewBox="0 0 128 48" width="128" height="48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        {{ if eq $i 0 }}
+        <path d="M6 34H122M6 38H122M33 46V5L8 34M33 5L60 34M95 46V5L68 34M95 5L120 34M18 34L33 14 49 34M79 34L95 14 110 34"/>
+        <path stroke="var(--js-accent)" d="M6 25L33 5 64 19 95 5 122 25"/>
+        {{ range slice 6 33 64 95 122 }}<circle cx="{{ . }}" cy="{{ if or (eq . 33) (eq . 95) }}5{{ else if eq . 64 }}19{{ else }}25{{ end }}" r="3" fill="var(--js-accent)" stroke="none"/>{{ end }}
+        {{ else if eq $i 1 }}
+        <path d="M6 24H122M64 2V46" opacity=".35"/>
+        <path d="M8 39C22 15 91 33 119 7C104 34 39 16 8 39Z"/>
+        <path stroke="var(--js-accent)" d="M20 42C30 10 88 24 107 4C98 36 40 22 20 42Z"/>
+        {{ else }}
+        <path d="M4 9H124V14H4ZM22 36H106V41H22ZM40 41V47M88 41V47M36 15V35M92 15V35"/>
+        <path stroke="var(--js-accent)" stroke-width="3" d="M32 19H96M32 25H96M32 31H96"/>
+        {{ end }}
+      </svg>
+      <h3>{{ .title }}</h3><p>{{ .summary }}</p>
+    </a>
+    {{ end }}
+  </div>
+</div>

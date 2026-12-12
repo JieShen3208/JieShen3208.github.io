@@ -1,21 +1,18 @@
 {{ $item := .item }}
 {{ $pub := partial "functions/resolve_publication.html" $item }}
-{{ $kind := "" }}
-{{ if in $item.Params.publication_types "article-journal" }}
-  {{ $kind = "Journal article" }}
-{{ else if in $item.Params.publication_types "paper-conference" }}
-  {{ $kind = "Conference paper" }}
-{{ else if in $item.Params.publication_types "article" }}
-  {{ $kind = "Preprint" }}
+{{ $first := eq (index $item.Params.authors 0) "Jie Shen" }}
+{{ $corresponding := eq $item.Params.corresponding "Jie Shen" }}
+{{ $number := 0 }}
+{{ range $i, $paper := (where site.RegularPages "Section" "publications").ByDate }}
+  {{ if eq $paper.RelPermalink $item.RelPermalink }}{{ $number = add $i 1 }}{{ end }}
 {{ end }}
-<article class="academic-paper">
-  {{ if .archive }}<h3 class="academic-paper-title"><a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a></h3>{{ else }}<h4 class="academic-paper-title"><a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a></h4>{{ end }}
+<article class="academic-paper" id="{{ printf "A%02d" $number }}">
+  <div class="paper-meta"><strong class="pub-id">{{ printf "A%02d" $number }}</strong> {{ if or $first $corresponding }}<span>{{ if and $first $corresponding }}First &amp; Corresponding Author{{ else if $first }}First Author{{ else }}Corresponding Author{{ end }}</span> {{ end }}{{ if eq $item.Params.date_precision "day" }}{{ $item.Date.Format "Jan 2, 2006" }}{{ else }}{{ $item.Date.Format "Jan 2006" }}{{ end }} · <em>{{ $pub.name | markdownify | plainify }}</em>{{ with $item.Params.language_note }} · {{ . }}{{ end }}</div>
+  {{ if .detail }}
+    <h1 class="academic-paper-title" data-pagefind-meta="title">{{ $item.Title }}{{ with $item.Params.title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</h1>
+  {{ else if .archive }}<h3 class="academic-paper-title"><a href="{{ $item.RelPermalink }}">{{ $item.Title }}{{ with $item.Params.title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</a></h3>{{ else }}<h4 class="academic-paper-title"><a href="{{ $item.RelPermalink }}">{{ $item.Title }}{{ with $item.Params.title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</a></h4>{{ end }}
   <div class="academic-paper-authors">{{ partial "page_metadata_authors.html" $item }}</div>
-  <div class="academic-paper-venue">
-    {{ with $pub.name }}<em>{{ . | markdownify | plainify }}</em><span>, </span>{{ end }}
-    <time datetime="{{ $item.Date.Format "2006" }}">{{ $item.Date.Format "2006" }}</time>
-    {{ with $kind }}<span class="academic-paper-type">{{ . }}</span>{{ end }}
-  </div>
+  {{ if and .detail $item.Params.corresponding }}<div class="cor-key">* Corresponding author · {{ $item.Params.corresponding }}</div>{{ end }}
   <div class="academic-paper-links">
     {{ partial "page_links.html" (dict "page" $item "is_list" 1) }}
   </div>

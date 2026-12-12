@@ -2,8 +2,39 @@
 <div class="academic-publications academic-container academic-archive">
   <header class="academic-archive-heading">
     <h1>{{ .Title }}</h1>
-    {{ with .Content }}<div>{{ . }}</div>{{ end }}
+    <nav class="js-links" aria-label="Publication types">
+      <a href="#journals">Journal articles ({{ len .RegularPages }})</a>
+      <a href="#conferences">Conference papers &amp; presentations ({{ len site.Data.conferences }})</a>
+    </nav>
   </header>
+  <div class="paper-panel">
+  <h2 class="pub-section" id="journals">Journal Articles</h2>
   {{ partial "academic/publication-groups.html" (dict "items" .RegularPages "archive" true) }}
+  </div>
+  <div class="paper-panel">
+  <h2 class="pub-section" id="conferences">Conference Papers &amp; Presentations</h2>
+  {{ $number := len site.Data.conferences }}
+  {{ $years := slice }}
+  {{ range sort site.Data.conferences "start" "desc" }}{{ $years = $years | append .year }}{{ end }}
+  {{ range (uniq $years) }}
+    <section class="academic-year-group">
+      <h3 class="academic-year">{{ . }}</h3>
+      <div class="academic-year-papers">
+        {{ range sort (where site.Data.conferences "year" .) "start" "desc" }}
+          <article class="academic-paper conference-item" id="{{ printf "C%02d" $number }}">
+            <div class="paper-meta"><strong class="pub-id">{{ printf "C%02d" $number }}</strong> {{ if .format }}<span>{{ if .accepted }}Accepted · {{ end }}{{ .format }}</span> {{ end }}{{ time.Format "Jan 2006" .start }}</div>
+            {{ $number = sub $number 1 }}
+            <h4 class="academic-paper-title">{{ .title }}{{ with .title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</h4>
+            <div class="academic-paper-authors">{{ range $i, $a := split .authors ", " }}{{ if $i }}, {{ end }}{{ if eq $a "Jie Shen" }}<strong class="font-bold">{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}</div>
+            <div class="academic-paper-venue">{{ if and .accepted (not .format) }}<strong>Accepted · </strong>{{ end }}<em>{{ .conference }}</em>. {{ .venue }}</div>
+            {{ with .url }}<div class="academic-paper-links"><a class="hb-attachment-link" href="{{ . }}">Proceedings ↗</a></div>{{ end }}
+          </article>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+  </div>
+  {{ partial "academic/tabs.html" . }}
+  <a class="pub-return" href="#journals">Back to journal articles ↑</a>
 </div>
 {{ end }}

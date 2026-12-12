@@ -7,9 +7,11 @@ authors:
 - Jie Shen
 - Lei Feng
 - Xiaorui Xie
-date: '2025-01-01'
+date: '2025-08-01'
 publishDate: '2026-09-06T23:37:47.089799Z'
+doi: "10.1016/j.istruc.2025.109239"
+corresponding: "Zhen Huang"
 publication_types:
-- paper-conference
+- article-journal
 publication: '*Structures*'
 ---

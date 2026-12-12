@@ -1,0 +1,221 @@
+[
+  {
+    "year": 2026,
+    "authors": "Jie Shen, M.S. Alam",
+    "title": "Seismic resilience assessment of isolated highway bridges in cold regions",
+    "venue": "Brisbane, Australia, December 1-4. (2026). 8B-B1-PM2-4. (Peer-reviewed)",
+    "accepted": false,
+    "url": "",
+    "start": "2026-12-01",
+    "format": "Oral presentation",
+    "conference": "2nd International Conference on Engineering Structures (ICES2026)"
+  },
+  {
+    "year": 2026,
+    "authors": "Jie Shen, S. Khan, M.S. Alam",
+    "title": "Intensity measure optimization of isolated bridges under mainshock -aftershock sequences with temperature variation",
+    "venue": "Vancouver, Canada, August 4-7. (2026). H10-4-506. (Peer-reviewed)",
+    "accepted": false,
+    "url": "",
+    "start": "2026-08-04",
+    "format": "Oral presentation",
+    "conference": "12th International Conference on Short and Medium Span Bridges (SMSB 2026)"
+  },
+  {
+    "year": 2026,
+    "authors": "S. Khan, Jie Shen, Q. Zhang, M.S. Alam",
+    "title": "Optimal seismic intensity measures for mainshock-aftershock time history analysis of circular reinforced concrete columns for crustal sequence-type motions",
+    "venue": "Vancouver, Canada, August 4-7. (2026). H10-1-354. (Peer-reviewed)",
+    "accepted": false,
+    "url": "",
+    "start": "2026-08-04",
+    "conference": "12th International Conference on Short and Medium Span Bridges (SMSB 2026)"
+  },
+  {
+    "year": 2026,
+    "authors": "Jie Shen, M.S. Alam, J. Dang, A. Igarashi",
+    "title": "Low-temperature real-time hybrid simulation of HDR bearings and fragility analysis of isolated bridges under mainshock -aftershock sequences",
+    "venue": "Beijing, China, July 27-31. (2026). 302a-98.",
+    "accepted": false,
+    "url": "",
+    "start": "2026-07-27",
+    "format": "Oral presentation",
+    "conference": "International Conference on Earthquake Engineering Commemorating the 50th Anniversary of the Great Tangshan Earthquake (ICEE 2026)"
+  },
+  {
+    "year": 2026,
+    "authors": "Jie Shen, S. Khan, M.S. Alam",
+    "title": "Parametric analysis of high damping rubber bearings using thermo-coupled restoring force models",
+    "venue": "Quebec City, Canada, June 3-5. (2026). ST7-143. (Peer-reviewed)",
+    "accepted": false,
+    "url": "",
+    "start": "2026-06-03",
+    "format": "Oral presentation",
+    "conference": "2026 Canadian Society for Civil Engineering Annual Conference (CSCE 2026)"
+  },
+  {
+    "year": 2025,
+    "authors": "A. Igarashi, Ji Dang, T. Himeno, Y. Hamada, Jie Shen",
+    "title": "Investigation of the effect of specimen dimensions considering thermal conduction of high-damping rubber bearings on restoring force characteristics",
+    "venue": "Kobe, Japan. September 1-3. (2025). B24-529. (In Japanese)",
+    "accepted": false,
+    "url": "",
+    "start": "2025-09-01",
+    "title_ja": "高減衰ゴム支承の熱伝導を考慮した試験体寸法が復元力特性に及ぼす影響の検討",
+    "conference": "45th JSCE Earthquake Engineering Symposium"
+  },
+  {
+    "year": 2025,
+    "authors": "N. Nabeshima, J. Dang, Y. Hamada, T. Himeno, H. Shinmyo, A. Igarashi, Jie Shen",
+    "title": "Proposal for bridge design considering the behavior of high-damping rubber bearings under low-temperature environments",
+    "venue": "Kobe, Japan. September 1-3. (2025). B24-495. (In Japanese)",
+    "accepted": false,
+    "url": "",
+    "start": "2025-09-01",
+    "title_ja": "高減衰ゴム支承の低温環境下における挙動を踏まえた橋梁設計の提案",
+    "conference": "45th JSCE Earthquake Engineering Symposium"
+  },
+  {
+    "year": 2025,
+    "authors": "N. Nabeshima, J. Dang, Y. Hamada, T. Himeno, H. Shinmyo, A. Igarashi, Jie Shen",
+    "title": "Proposal for modeling the behavior of high-damping rubber bearings under low-temperature environments",
+    "venue": "Kobe, Japan. September 1-3. (2025). B24-488. (In Japanese)",
+    "accepted": false,
+    "url": "",
+    "start": "2025-09-01",
+    "title_ja": "低温環境下における高減衰ゴム支承の挙動のモデル化に関する提案",
+    "conference": "45th JSCE Earthquake Engineering Symposium"
+  },
+  {
+    "year": 2025,
+    "authors": "N. Nabeshima, J. Dang, Y. Hamada, T. Himeno, H. Shinmyo, A. Igarashi, Jie Shen",
+    "title": "Real-time hybrid testing of spring-restrained lead-plug high-damping laminated rubber bearings under low-temperature conditions",
+    "venue": "Kobe, Japan. September 1-3. (2025). CS10-122. (In Japanese)",
+    "accepted": false,
+    "url": "",
+    "start": "2025-09-01",
+    "title_ja": "低温環境下でのスプリング拘束型鉛プラグ入り高減衰積層ゴム支承の実時間ハイブリッド実験",
+    "conference": "Japan Society of Civil Engineering (JSCE) Annual Meeting"
+  },
+  {
+    "year": 2025,
+    "authors": "Jie Shen, M.S. Alam, J. Dang, A. Igarashi",
+    "title": "Seismic fragility, risk, and life-cycle cost estimation of isolated bridges considering temperature effects",
+    "venue": "Vancouver, Canada. August 11-15. (2025).",
+    "accepted": false,
+    "url": "",
+    "start": "2025-08-11",
+    "format": "Oral presentation",
+    "conference": "3rd China-Canada Symposium on Structural and Earthquake Engineering (3rd CCSSEE)"
+  },
+  {
+    "year": 2025,
+    "authors": "Jie Shen, J. Dang, M.S. Alam, A. Igarashi, Y. Hamada, T. Himeno",
+    "title": "Seismic risk of isolated highway bridges with HDRBs in cold regions",
+    "venue": "Los Angeles, United States. June 1-6. (2025). S9. (Peer-reviewed)",
+    "accepted": false,
+    "url": "https://www.scipedia.com/public/Shen_et_al_2025a",
+    "start": "2025-06-01",
+    "format": "Oral presentation",
+    "conference": "14th International Conference on Structural Safety and Reliability (ICOSSAR’25)"
+  },
+  {
+    "year": 2025,
+    "authors": "Jie Shen, J. Dang, A. Igarashi, Y. Hamada, T. Himeno",
+    "title": "Rate-dependent thermo-mechanical coupling hysteretic model for lead high-damping rubber bearings at low temperature",
+    "venue": "Nagaoka, Japan. January 9-10. (2025).",
+    "accepted": false,
+    "url": "",
+    "start": "2025-01-09",
+    "format": "Oral presentation",
+    "conference": "15th Symposium on Infrastructure and Lifeline Disaster Mitigation Measures"
+  },
+  {
+    "year": 2024,
+    "authors": "N. Nabeshima, J. Dang, Y. Hamada, T. Himeno, H. Shinmyo, A. Igarashi, Jie Shen",
+    "title": "Verification of double-target model and real-time hybrid testing for SPR-S bearings under low-temperature conditions",
+    "venue": "Tokyo, Japan. July 17-18. (2024). (In Japanese)",
+    "accepted": false,
+    "url": "",
+    "start": "2024-07-17",
+    "title_ja": "低温環境下のSPR-S支承のためのDouble-Targetモデルおよび実時間ハイブリッド実験を用いた検証",
+    "conference": "27th Symposium on Seismic Design of Bridges and Related Structures"
+  },
+  {
+    "year": 2024,
+    "authors": "Jie Shen, A. Igarashi, J. Dang, Y. Hamada, T. Himeno",
+    "title": "A multi-layer thermal coupling hysteric model for high damping rubber bearings at low temperature",
+    "venue": "Milan, Italy. June 30-July 5. (2024). IDD8. (Peer-reviewed)",
+    "accepted": false,
+    "url": "https://proceedings-wcee.org/view.html?id=25285&conference=18WCEE",
+    "start": "2024-06-30",
+    "format": "Oral presentation",
+    "conference": "18th World Conference on Earthquake Engineering (WCEE 2024)"
+  },
+  {
+    "year": 2024,
+    "authors": "Jie Shen, A. Igarashi, J. Dang, Y. Hamada, T. Himeno",
+    "title": "Heating and thermal conductivity effect inside high damping rubber bearing at low temperature",
+    "venue": "Manchester, United Kingdom. April 10-12. (2024). pp.904-912. (Peer-reviewed)",
+    "accepted": false,
+    "url": "https://doi.org/10.2749/manchester.2024.0904",
+    "start": "2024-04-10",
+    "format": "Oral presentation",
+    "conference": "IABSE Symposium Manchester 2024: Construction’s Role for a World in Emergency"
+  },
+  {
+    "year": 2023,
+    "authors": "Jie Shen, A. Igarashi, J. Dang, Y. Hamada, T. Himeno",
+    "title": "A multi-layer thermo-mechanical coupling model for high damping rubber bearings at low temperature",
+    "venue": "Yokohama, Japan. November 23-25. (2023). B-7-6. (Excellent presentation award)",
+    "accepted": false,
+    "url": "",
+    "start": "2023-11-23",
+    "format": "Oral presentation",
+    "conference": "16th Japanese Earthquake Engineering Symposium (JEES)"
+  },
+  {
+    "year": 2023,
+    "authors": "Jie Shen, A. Igarashi, J. Dang, Y. Hamada, T. Himeno, H. Shinmyo, N. Nabeshima",
+    "title": "A multi-layer thermal coupled hysteretic model for high damping rubber bearings at low temperature",
+    "venue": "Hiroshima, Japan. September 14-15. (2023). CS2-12. (Excellent presentation award)",
+    "accepted": false,
+    "url": "",
+    "start": "2023-09-14",
+    "format": "Oral presentation",
+    "conference": "78th Japan Society of Civil Engineering (JSCE) Annual Meeting"
+  },
+  {
+    "year": 2023,
+    "authors": "N. Nabeshima, J. Dang, Y. Hamada, T. Himeno, H. Shinmyo, A. Igarashi, Jie Shen",
+    "title": "Real-time hybrid experiments on seismic isolation bearings under low-temperature conditions",
+    "venue": "Naha, Japan. September 7-8. (2023). B14-146. (In Japanese)",
+    "accepted": false,
+    "url": "",
+    "start": "2023-09-07",
+    "title_ja": "低温環境下での免震支承を対象とした実時間ハイブリッド実験",
+    "conference": "43rd JSCE Earthquake Engineering Symposium"
+  },
+  {
+    "year": 2023,
+    "authors": "N. Nabeshima, J. Dang, Y. Hamada, T. Himeno, H. Shinmyo, A. Igarashi, Jie Shen",
+    "title": "Real-time hybrid testing of spring-restrained lead-plug high-damping laminated rubber bearings under low-temperature conditions",
+    "venue": "Tokyo, Japan. July 26-27. (2023). 27-32. (In Japanese)",
+    "accepted": false,
+    "url": "",
+    "start": "2023-07-26",
+    "title_ja": "低温環境下でのスプリング拘束型鉛プラグ入り高減衰積層ゴム支承の実時間ハイブリッド実験",
+    "conference": "26th Symposium on Seismic Design of Bridges and Related Structures"
+  },
+  {
+    "year": 2022,
+    "authors": "Jie Shen, Y. Tan, A. Igarashi",
+    "title": "Numerical investigation on high damping rubber (HDR) bearing at low temperature with hybrid simulation",
+    "venue": "Singapore. November 17-18. (2022). S-3-5.",
+    "accepted": false,
+    "url": "",
+    "start": "2022-11-17",
+    "format": "Oral presentation",
+    "conference": "33rd KKHTCNN Symposium on Civil Engineering"
+  }
+]

@@ -1,0 +1,4 @@
+<div class="academic-section-heading">
+  {{ if .primary }}<h1>{{ .title }}</h1>{{ else }}<h2>{{ .title }}</h2>{{ end }}
+  <a href="{{ .path | relLangURL }}">{{ .label }} <span aria-hidden="true">→</span></a>
+</div>

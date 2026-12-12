@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: ""
     # Site meta description for search engines and social sharing
-    description: "Jie Shen, Postdoctoral Fellow at the University of British Columbia. Research in structural and earthquake engineering, seismic resilience, bridge engineering, and seismic isolation."
+    description: "Jie Shen, Postdoctoral Fellow at the University of British Columbia. Research in Structural Engineering & Earthquake Engineering, machine learning, bridge seismic resilience and isolation in cold regions."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "" # Twitter/X handle for Twitter Cards (without @)
@@ -37,7 +37,7 @@ hugoblox:
     pack: "default"
     # Optional: Override theme pack colors
     colors:
-      primary: "" # Tailwind palette name or hex (e.g., "indigo" or "#6366f1")
+      primary: "blue" # Tailwind palette name or hex (e.g., "indigo" or "#6366f1")
       secondary: ""
       neutral: "" # Affects gray utilities (text-gray-*, bg-gray-*)
     # Optional: Mode-specific color overrides

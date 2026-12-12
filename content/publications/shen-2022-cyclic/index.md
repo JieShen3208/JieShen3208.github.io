@@ -5,16 +5,14 @@ authors:
 - Zhen Huang
 - Xinyu Song
 - Huaquan Lin
-date: '2022-01-01'
+date: '2022-10-01'
 publishDate: '2026-09-06T23:37:47.028412Z'
+doi: "10.1016/j.compstruct.2022.115938"
+corresponding: "Zhen Huang"
 publication_types:
 - article-journal
 publication: '*Composite Structures*'
 links:
-  - type: doi
-    icon: hero/link
-    url: https://doi.org/10.1016/j.compstruct.2022.115938
-
   - type: pdf
     icon: hero/document-text
     url: 1-s2.0-S0263822322006973-main.pdf

@@ -5,9 +5,11 @@ authors:
 - Jie Shen
 - Zhen Huang
 - Xinyu Song
-date: '2024-01-01'
+date: '2024-07-01'
 publishDate: '2026-09-06T23:37:47.070315Z'
+doi: "10.1016/j.istruc.2024.106784"
+corresponding: "Zhen Huang"
 publication_types:
-- paper-conference
+- article-journal
 publication: '*Structures*'
 ---

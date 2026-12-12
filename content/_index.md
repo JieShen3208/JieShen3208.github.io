@@ -1,45 +1,21 @@
 ---
 title: ''
-summary: 'Jie Shen — structural and earthquake engineering researcher at the University of British Columbia.'
+summary: 'Jie Shen — Structural Engineering & Earthquake Engineering, machine learning and bridge resilience at UBC.'
 type: landing
 sections:
-  - block: resume-biography-3
+  - block: profile
     id: about
     content:
-      username: me  
-      text: ''
-      headings:
-        about: About
-        education: Education
-        interests: Research interests
+      username: me
     design:
-      background:
-        gradient_mesh:
-          enable: false
-      name:
-        size: md
-      avatar:
-        size: medium
-        shape: circle
       spacing:
-        padding: ['3rem', '0', '3rem', '0']
-  - block: markdown
-    id: research
-    content:
-      title: Research
-      text: |-
-        My research focuses on the seismic resilience of structures and bridges, with particular interests in seismic isolation and climate-adapted infrastructure. I use experimental testing, hybrid simulation, and probabilistic performance assessment to study structural behaviour and earthquake risk.
-
-        [Explore research →](/research/)
-    design:
-      columns: '1'
-      spacing:
-        padding: ['3rem', '0', '3rem', '0']
+        padding: ['0', '0', '0', '0']
   - block: academic-publications
     id: publications
     content:
-      title: Recent Publications
-      count: 6
+      title: Selected Publications
+      featured: true
+      count: 4
     design:
       spacing:
         padding: ['3rem', '0', '4rem', '0']

@@ -1,0 +1,39 @@
+{{ $copy := .wcBlock.content }}
+{{ $me := index site.Data.authors $copy.username }}
+<article class="academic-page">
+  <h1>Biography</h1>
+  {{ with $copy.intro }}{{ . | markdownify }}{{ end }}
+  <h2>Experience</h2>
+  <ul class="career">
+    {{ range $me.experience }}
+      {{ $lines := split (strings.TrimSpace .summary) "\n\n" }}
+      <li>
+        <div class="period">{{ time.Format "Jan 2006" (print .start "-01") }} – {{ with .end }}{{ time.Format "Jan 2006" (print . "-01") }}{{ else }}Present{{ end }}</div>
+        <section><strong>{{ .role }}</strong><br>{{ .org }}{{ with .country }}, {{ . }}{{ end }}<div>{{ index $lines 0 }}{{ partial "academic/lab.html" . }}{{ with index $lines 1 }}<br>{{ . }}{{ end }}</div></section>
+      </li>
+    {{ end }}
+  </ul>
+  <h2>Education</h2>
+  <ul class="career">
+    {{ range $entry := $me.education }}
+      <li>
+        <div class="period">{{ time.Format "Jan 2006" (print .start "-01") }} – {{ time.Format "Jan 2006" (print .end "-01") }}</div>
+        <section><strong>{{ .degree }}</strong><br>{{ .institution }}{{ with .country }}, {{ . }}{{ end }}{{ with .institute }}<div>{{ . }}{{ partial "academic/lab.html" $entry }}</div>{{ end }}{{ with .advisor }}<div>Supervisor: {{ . }}</div>{{ end }}</section>
+      </li>
+    {{ end }}
+  </ul>
+  {{ if $copy.show_awards }}
+  <h2>Honors &amp; Awards</h2>
+  <ul class="career">
+    {{ range $copy.awards }}
+      <li>
+        <div class="period">{{ .date }}</div>
+        <section><strong>{{ .title }}</strong><div>{{ .issuer }}</div></section>
+      </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+  <h2>Professional Service</h2>
+  <p><strong>Journal Reviewer</strong></p>
+  <ul class="review-journals">{{ range $copy.journals }}<li><em>{{ . }}</em></li>{{ end }}</ul>
+</article>

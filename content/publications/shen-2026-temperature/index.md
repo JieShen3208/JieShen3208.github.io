@@ -4,11 +4,14 @@ title: 'Temperature effects on probabilistic seismic fragility of isolated bridg
   measure optimization'
 authors:
 - Jie Shen
-- M Shahria Alam
+- M. Shahria Alam
 - Saqib Khan
 - Jian Zhou
-date: '2026-01-01'
+date: '2026-11-01'
 publishDate: '2026-09-06T23:37:47.128704Z'
+doi: "10.1016/j.engstruct.2026.123595"
+featured: true
+corresponding: "M. Shahria Alam"
 publication_types:
 - article-journal
 publication: '*Engineering Structures*'

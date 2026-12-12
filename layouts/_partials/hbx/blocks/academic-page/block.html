@@ -1,0 +1,16 @@
+{{ $copy := .wcBlock.content }}
+<article class="academic-page">
+  <h1>{{ $copy.title }}</h1>
+  {{ if $copy.schools }}<p>{{ $copy.text | markdownify }}</p>{{ else }}{{ $copy.text | markdownify }}{{ end }}
+  {{ range $copy.schools }}
+    <h2>{{ .name }}</h2>
+    <ul class="career">
+      {{ range .courses }}
+        <li>
+          <div class="period">{{ .period }}</div>
+          <section><strong>{{ .name }}</strong><div class="course-meta">Teaching Assistant · Undergraduate · {{ .students }} students</div></section>
+        </li>
+      {{ end }}
+    </ul>
+  {{ end }}
+</article>

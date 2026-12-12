@@ -1,0 +1,21 @@
+<script>
+(() => {
+  const root = document.querySelector('.academic-archive');
+  const panels = root.querySelectorAll('.paper-panel');
+  const tabs = root.querySelectorAll('.js-links a');
+  function showSection() {
+    const active = location.hash === '#conferences' ? 1 : 0;
+    panels.forEach((panel, i) => panel.hidden = i !== active);
+    tabs.forEach((tab, i) => tab.setAttribute('aria-current', i === active ? 'true' : 'false'));
+  }
+  tabs.forEach(tab => tab.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== tab.hash) history.pushState(null, '', tab.hash);
+    showSection();
+  }));
+  window.addEventListener('hashchange', showSection);
+  root.classList.add('interactive');
+  showSection();
+})();
+</script>

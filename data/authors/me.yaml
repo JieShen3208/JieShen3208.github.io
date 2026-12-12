@@ -18,7 +18,9 @@ status:
 role: Postdoctoral Fellow
 
 bio: |
-  Jie Shen is a Postdoctoral Fellow at the University of British Columbia. His research focuses on structural and earthquake engineering, with particular interests in seismic resilience, bridge engineering, seismic isolation, climate-adapted infrastructure, experimental testing, hybrid simulation, and probabilistic performance assessment.
+  I am a Postdoctoral Fellow at the [Applied Laboratory for Advanced Materials and Structures (ALAMS)](https://alams.ok.ubc.ca/) in the School of Engineering at the University of British Columbia, where I work with Prof. M. Shahria Alam.
+
+  I study how bridges withstand earthquakes in cold regions. My current Mitacs Accelerate project combines machine learning, laboratory testing and hybrid simulation to assess the seismic resilience of isolated bridges under extreme temperatures.
 
 affiliations:
   - name: University of British Columbia
@@ -30,7 +32,7 @@ links:
     label: E-mail
 
   - icon: custom/google-scholar
-    url: https://scholar.google.com/citations?user=BYWjpGcAAAAJ&hl
+    url: https://scholar.google.com/citations?user=BYWjpGcAAAAJ&hl=en
     label: Google Scholar
 
   - icon: academicons/orcid
@@ -46,15 +48,18 @@ links:
     label: GitHub
 
 interests:
-  - Structural and Earthquake Engineering
-  - Seismic Resilience
-  - Bridge Engineering
-  - Seismic Isolation
-  - Climate-Adapted Infrastructure
+  - Machine learning for infrastructure
+  - Bridge seismic resilience
+  - Seismic isolation
+  - Real-time hybrid simulation
+  - Life-cycle risk assessment
 
 experience:
   - role: Postdoctoral Fellow
     org: University of British Columbia
+    country: Canada
+    lab: Applied Laboratory for Advanced Materials and Structures (ALAMS)
+    lab_url: https://alams.ok.ubc.ca/
     start: '2025-04'
     summary: |
       School of Engineering
@@ -62,6 +67,9 @@ experience:
       Supervisor: Prof. M. Shahria Alam
   - role: Postdoctoral Fellow
     org: Saitama University
+    country: Japan
+    lab: Structural Mechanics and Dynamics Group
+    lab_url: https://smdg.civil.saitama-u.ac.jp/en/index_e.html
     start: '2024-10'
     end: '2025-03'
     summary: |
@@ -72,15 +80,23 @@ experience:
 education:
   - degree: Ph.D. in Civil Engineering
     institution: Kyoto University
+    country: Japan
+    lab: Urban Compound Disaster Protection Research Section
+    lab_url: https://taisui5.dpri.kyoto-u.ac.jp/index_en.html
+    institute: Disaster Prevention Research Institute (DPRI)
+    advisor: Prof. Akira Igarashi
     start: '2021-10'
     end: '2024-09'
 
-  - degree: M.Eng. in Civil Engineering
+  - degree: M.Sc. in Civil Engineering
     institution: Southeast University
+    country: China
+    advisor: Prof. Zhen Huang
     start: '2018-09'
     end: '2021-06'
 
-  - degree: B.Eng. in Civil Engineering
+  - degree: B.Sc. in Civil Engineering
     institution: Nanjing Forestry University
+    country: China
     start: '2014-09'
     end: '2018-06'

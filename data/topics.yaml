@@ -1,0 +1,9 @@
+- id: ai
+  title: AI for bridge engineering
+  summary: Using machine learning to guide design decisions and detect damage in bridge images.
+- id: testing
+  title: Real-time hybrid simulation
+  summary: Testing physical bearings in a simulated bridge to study their response to earthquakes.
+- id: risk
+  title: Seismic risk in cold regions
+  summary: Tracing how changes in bearing behaviour affect bridge damage and life-cycle costs.

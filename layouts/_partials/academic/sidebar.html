@@ -1,0 +1,18 @@
+{{ $me := site.Data.authors.me }}
+<aside class="scholar" aria-label="Profile and contact">
+  {{ with resources.Get "media/authors/me.jpg" }}
+    {{ $img := .Fill "400x400 Center" }}
+    <img src="{{ $img.RelPermalink }}" class="avatar rounded-full border-4 border-white shadow-2xl" width="200" height="200" style="width:200px;height:200px;object-fit:cover" alt="{{ $me.name.display }}">
+  {{ end }}
+  <div class="identity">
+    <h2>{{ $me.name.display }}, PhD</h2>
+    <strong>{{ $me.role }}</strong>
+    <p>School of Engineering<br>{{ (index $me.affiliations 0).name }}</p>
+  </div>
+  <nav aria-label="Contact and profiles">
+    {{ range $me.links }}
+      <a href="{{ .url }}">{{ partial "functions/get_icon" (dict "name" .icon "attributes" "width=18 height=18 aria-hidden=true") }}<span>{{ if eq .label "E-mail" }}{{ strings.TrimPrefix "mailto:" .url }}{{ else }}{{ .label }}{{ end }}</span></a>
+    {{ end }}
+  </nav>
+  <div class="interests"><h3>Research Interests</h3>{{ range $me.interests }}<span>{{ . }}</span>{{ end }}</div>
+</aside>

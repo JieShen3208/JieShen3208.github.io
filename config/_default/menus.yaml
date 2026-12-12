@@ -1,14 +1,16 @@
-# Main navigation. Add Teaching and CV when the corresponding content is ready.
 main:
-  - name: About
-    url: /#about
+  - name: Home
+    url: /
     weight: 10
+  - name: Biography
+    url: experience/
+    weight: 20
   - name: Research
     url: research/
-    weight: 20
-  - name: Publications
-    url: publications/
     weight: 30
-  - name: Experience
-    url: experience/
+  - name: Publication
+    url: publications/
     weight: 40
+  - name: Teaching
+    url: teaching/
+    weight: 50
