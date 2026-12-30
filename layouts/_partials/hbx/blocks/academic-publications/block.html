@@ -10,9 +10,9 @@
   <div class="reaction-row">
     <strong>Thanks for stopping by!</strong>
     <div role="group" aria-label="Leave a reaction">
-      <button type="button" aria-pressed="false" data-reply="Thanks for the support!"><span aria-hidden="true">👍</span> Like</button>
-      <button type="button" aria-pressed="false" data-reply="That made my day!"><span aria-hidden="true">❤️</span> Love</button>
-      <button type="button" aria-pressed="false" data-reply="Impact detected. No structural damage."><span aria-hidden="true"><i>🤜</i><i>🤛</i></span> Fist bump</button>
+      <button type="button" aria-pressed="false" data-reply="Thanks for the support!"><span aria-hidden="true">👍</span> Like <b></b></button>
+      <button type="button" aria-pressed="false" data-reply="That made my day!"><span aria-hidden="true">❤️</span> Love <b></b></button>
+      <button type="button" aria-pressed="false" data-reply="Impact detected. No structural damage."><span aria-hidden="true"><i>🤜</i><i>🤛</i></span> Fist bump <b></b></button>
     </div>
   </div>
   <p role="status"></p>
@@ -21,19 +21,58 @@
 (() => {
   const panel = document.querySelector('#reactions');
   const buttons = [...panel.querySelectorAll('button')];
-  const key = 'jie-home-reaction';
-  function select(index) {
-    buttons.forEach((button,i) => {
-      button.setAttribute('aria-pressed', String(i === index));
-    });
-    panel.querySelector('[role=status]').textContent = buttons[index]?.dataset.reply || '';
+  const status = panel.querySelector('[role=status]');
+  const key = 'jie-reaction-visitor';
+  let visitor = null, pending = null;
+  try { visitor = localStorage.getItem(key); } catch {}
+  async function sync(selection = null) {
+    if (pending) {
+      if (selection === null || pending.writing) return;
+      pending.controller.abort();
+    }
+    const writing = selection !== null;
+    const controller = new AbortController();
+    pending = { controller, writing };
+    const timer = setTimeout(() => controller.abort(), 10000);
+    if (writing) buttons.forEach(b => b.disabled = true);
+    try {
+      if (writing && !visitor) {
+        const id = crypto.randomUUID();
+        localStorage.setItem(key, id);
+        visitor = id;
+      }
+      const response = await fetch('https://nrpxwaycgmhmxjsblijr.supabase.co/rest/v1/rpc/home_reactions', {
+        method: 'POST', signal: controller.signal, referrerPolicy: 'no-referrer',
+        headers: { 'Content-Type': 'application/json', apikey: 'sb_publishable_17sLrIdqRDX35RO5j_wixw_Yw0nVKbl' },
+        body: JSON.stringify({visitor_id: visitor, selection})
+      });
+      if (!response.ok) throw new Error();
+      const {mine, counts} = await response.json();
+      if (pending?.controller !== controller) return;
+      buttons.forEach((button,i) => {
+        button.setAttribute('aria-pressed', String(i === mine));
+        button.querySelector('b').textContent = counts[i].toLocaleString();
+      });
+      status.textContent = buttons[mine]?.dataset.reply || '';
+    } catch {
+      if (writing) status.textContent = 'Could not confirm your reaction. Please refresh and try again.';
+    } finally {
+      clearTimeout(timer);
+      if (pending?.controller === controller) {
+        pending = null;
+        buttons.forEach(b => b.disabled = false);
+      }
+    }
   }
-  try { select(Number(localStorage.getItem(key) ?? -1)); } catch {}
-  buttons.forEach((button,i) => button.addEventListener('click', () => {
-    const index = button.getAttribute('aria-pressed') === 'true' ? -1 : i;
-    select(index);
-    try { localStorage.setItem(key, String(index)); } catch {}
-  }));
+  buttons.forEach((button,i) => button.addEventListener('click', () =>
+    sync(button.getAttribute('aria-pressed') === 'true' ? -1 : i)));
+  sync();
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) sync();
+  });
+  setInterval(() => {
+    if (!document.hidden && panel.getBoundingClientRect().top < innerHeight) sync();
+  }, 30000);
 })();
 </script>
 {{ end }}
