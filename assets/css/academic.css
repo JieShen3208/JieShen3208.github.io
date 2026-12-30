@@ -380,3 +380,6 @@ body:has(.publication-detail) #nav-menu .nav-link:is([href*="publications/"],[hr
   font-weight: 600;
   color: var(--blue);
 }
+
+/* Preserve the centred menu and right-hand controls. */
+.page-header .navbar-brand { visibility: hidden; }
