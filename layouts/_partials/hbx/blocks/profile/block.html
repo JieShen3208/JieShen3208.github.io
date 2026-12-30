@@ -9,7 +9,7 @@
   <div class="js-topics">
     {{ range $i, $topic := site.Data.topics }}
     <a href="/research/#{{ .id }}">
-      <h3>{{ .title }}</h3><p>{{ .summary }}</p>
+      <h3>{{ .highlight }}</h3><p>{{ .summary }}</p>
     </a>
     {{ end }}
   </div>

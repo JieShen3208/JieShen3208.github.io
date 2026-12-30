@@ -5,3 +5,35 @@
   {{ partial "academic/section-heading.html" (dict "title" (.wcBlock.content.title | default "Publications") "path" "publications/" "label" "All publications") }}
   {{ partial "academic/publication-groups.html" (dict "items" (first $count $items.ByDate.Reverse) "archive" false) }}
 </div>
+{{ if .wcPage.IsHome }}
+<section id="reactions" class="academic-container" aria-label="Reactions">
+  <div class="reaction-row">
+    <strong>Thanks for stopping by!</strong>
+    <div role="group" aria-label="Leave a reaction">
+      <button type="button" aria-pressed="false" data-reply="Thanks for the support!"><span aria-hidden="true">👍</span> Like</button>
+      <button type="button" aria-pressed="false" data-reply="That made my day!"><span aria-hidden="true">❤️</span> Love</button>
+      <button type="button" aria-pressed="false" data-reply="Impact detected. No structural damage."><span aria-hidden="true"><i>🤜</i><i>🤛</i></span> Fist bump</button>
+    </div>
+  </div>
+  <p role="status"></p>
+</section>
+<script>
+(() => {
+  const panel = document.querySelector('#reactions');
+  const buttons = [...panel.querySelectorAll('button')];
+  const key = 'jie-home-reaction';
+  function select(index) {
+    buttons.forEach((button,i) => {
+      button.setAttribute('aria-pressed', String(i === index));
+    });
+    panel.querySelector('[role=status]').textContent = buttons[index]?.dataset.reply || '';
+  }
+  try { select(Number(localStorage.getItem(key) ?? -1)); } catch {}
+  buttons.forEach((button,i) => button.addEventListener('click', () => {
+    const index = button.getAttribute('aria-pressed') === 'true' ? -1 : i;
+    select(index);
+    try { localStorage.setItem(key, String(index)); } catch {}
+  }));
+})();
+</script>
+{{ end }}

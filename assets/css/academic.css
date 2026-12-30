@@ -383,3 +383,17 @@ body:has(.publication-detail) #nav-menu .nav-link:is([href*="publications/"],[hr
 
 /* Preserve the centred menu and right-hand controls. */
 .page-header .navbar-brand { visibility: hidden; }
+
+#reactions {border-top:1px solid var(--rule);padding:1.2rem 0 0;color:var(--ink);font:1.06rem/1.5 var(--reading-font)}
+#reactions .reaction-row,#reactions [role=group]{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+#reactions .reaction-row{justify-content:space-between;gap:.8rem}
+#reactions button{border:1px solid var(--rule);background:var(--card);border-radius:2rem;padding:.4rem .8rem;cursor:pointer;font:600 .96rem/1.5 var(--detail-font);color:var(--blue)}
+#reactions button:is(:hover,:focus-visible){border-color:var(--blue);background:var(--tint)}
+#reactions button[aria-pressed=true]{background:var(--blue);color:var(--card)}
+#reactions [role=status]{margin:.55rem 0 0;min-height:1.5em;color:var(--bronze);font-style:italic}
+#reactions i{display:inline-block;font-style:normal;--offset:-.26em}
+#reactions i+i{--offset:.26em}
+@media(prefers-reduced-motion:no-preference){
+ #reactions [aria-pressed=true] i{animation:bump .5s ease-out}
+ @keyframes bump{30%{transform:translateX(var(--offset))}60%{transform:translateX(calc(-.5 * var(--offset))) scale(1.13)}}
+}

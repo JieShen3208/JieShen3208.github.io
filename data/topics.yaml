@@ -1,7 +1,8 @@
 - id: ai
   short: Deep learning
   title: Deep Learning for Bridge Engineering
-  summary: Can deep learning help engineers compare bridge designs as components age and temperatures change?
+  highlight: Deep Learning for Bridge Design
+  summary: This ongoing study explores whether deep learning can predict how different bridge designs respond to earthquakes as components age and temperatures change.
   background: >-
     A bridge design that limits earthquake damage when the bridge is new may perform differently after decades of service. Engineers need to compare designs across a range of temperatures and stages of deterioration.
   challenge: >-
@@ -12,7 +13,8 @@
 - id: risk
   short: Isolated bridges
   title: Seismic Performance and Resilience of Isolated Bridges
-  summary: In one bridge case study, accounting for temperature increased the estimated annual loss from earthquakes by about 36%.
+  highlight: Seismic Resilience of Isolated Bridges
+  summary: Seismic risk and resilience assessments examine how low temperatures and aftershocks affect bridge damage, repair costs and the time needed to restore traffic.
   background: >-
     After an earthquake, even a bridge that remains standing may be closed to traffic. For bridge owners, the cost of repairs and the time needed to restore service are central to evaluating the benefits of seismic isolation.
   challenge: >-
@@ -26,7 +28,8 @@
 - id: testing
   short: Isolation bearings
   title: Seismic Isolation Bearings
-  summary: In hybrid tests, both bearing types stiffened in the cold, while their equivalent damping changed relatively little.
+  highlight: Isolation Bearings in Cold Regions
+  summary: Real-time hybrid tests and thermomechanical models reveal how self-heating changes the forces that rubber bearings transmit during earthquakes in cold regions.
   background: >-
     High-damping rubber bearings help protect bridges by deforming laterally and dissipating energy during earthquakes. Their stiffness and damping influence both the forces transmitted to the bridge and the displacement the bearings must accommodate.
   challenge: >-
@@ -41,7 +44,8 @@
 - id: composites
   short: Concrete members
   title: Concrete Members with Composite Reinforcement
-  summary: In cyclic tests, shear walls with CFRP grids and engineered cementitious composites sustained greater deformation and dissipated more energy than walls without the composites.
+  highlight: Composite Reinforcement for Concrete
+  summary: Laboratory tests and numerical models examine how carbon fibre grids affect the shear strength of concrete beams and the cyclic behaviour of shear walls.
   background: >-
     Carbon fibre–reinforced polymer (CFRP) grids offer a corrosion-resistant way to reinforce concrete. For use in seismic regions, engineers need to understand how walls and beams reinforced with these grids carry shear and deform as cracks develop.
   challenge: >-
