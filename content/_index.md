@@ -1,5 +1,7 @@
 ---
 title: ''
+seo:
+  title: Jie Shen’s Personal Homepage
 summary: 'Jie Shen — Structural Engineering & Earthquake Engineering, machine learning and bridge resilience at UBC.'
 type: landing
 sections:
