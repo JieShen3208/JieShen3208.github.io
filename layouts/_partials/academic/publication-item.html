@@ -7,13 +7,15 @@
   {{ if eq $paper.RelPermalink $item.RelPermalink }}{{ $number = add $i 1 }}{{ end }}
 {{ end }}
 <article class="academic-paper" id="{{ printf "A%02d" $number }}">
-  <div class="paper-meta"><strong class="pub-id">{{ printf "A%02d" $number }}</strong> {{ if or $first $corresponding }}<span>{{ if and $first $corresponding }}First &amp; Corresponding Author{{ else if $first }}First Author{{ else }}Corresponding Author{{ end }}</span> {{ end }}{{ if eq $item.Params.date_precision "day" }}{{ $item.Date.Format "Jan 2, 2006" }}{{ else }}{{ $item.Date.Format "Jan 2006" }}{{ end }} · <em>{{ $pub.name | markdownify | plainify }}</em>{{ with $item.Params.language_note }} · {{ . }}{{ end }}</div>
+  <div class="paper-meta"><strong class="pub-id">{{ printf "A%02d" $number }}</strong> {{ if or $first $corresponding }}<span>{{ if and $first $corresponding }}First &amp; Corresponding Author{{ else if $first }}First Author{{ else }}Corresponding Author{{ end }}</span> {{ end }}{{ if eq $item.Params.date_precision "year" }}{{ $item.Date.Format "2006" }}{{ else if eq $item.Params.date_precision "day" }}{{ $item.Date.Format "Jan 2, 2006" }}{{ else }}{{ $item.Date.Format "Jan 2006" }}{{ end }} · <em>{{ $pub.name | markdownify | plainify }}</em>{{ with $item.Params.citation_detail }}, {{ . }}{{ end }}{{ with $item.Params.language_note }} · {{ . }}{{ end }}</div>
   {{ if .detail }}
     <h1 class="academic-paper-title" data-pagefind-meta="title">{{ $item.Title }}{{ with $item.Params.title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</h1>
   {{ else if .archive }}<h3 class="academic-paper-title"><a href="{{ $item.RelPermalink }}">{{ $item.Title }}{{ with $item.Params.title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</a></h3>{{ else }}<h4 class="academic-paper-title"><a href="{{ $item.RelPermalink }}">{{ $item.Title }}{{ with $item.Params.title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</a></h4>{{ end }}
   <div class="academic-paper-authors">{{ partial "page_metadata_authors.html" $item }}</div>
   {{ if and .detail $item.Params.corresponding }}<div class="cor-key">* Corresponding author · {{ $item.Params.corresponding }}</div>{{ end }}
   <div class="academic-paper-links">
-    {{ partial "page_links.html" (dict "page" $item "is_list" 1) }}
+    {{ with $item.Params.doi }}<a class="hb-attachment-link" target="_blank" rel="noopener noreferrer" href="https://doi.org/{{ . }}">DOI ↗</a>{{ end }}
+    {{ range $item.Params.links }}{{ if eq .type "pdf" }}<a class="hb-attachment-link" href="{{ $item.RelPermalink }}{{ .url }}">PDF</a>{{ end }}{{ end }}
+    {{ partial "academic/citation.html" (dict "authors" $item.Params.authors "title" $item.Title "journal" ($pub.name | markdownify | plainify | htmlUnescape) "detail" $item.Params.citation_detail "year" ($item.Date.Format "2006") "doi" $item.Params.doi "japanese" $item.Params.title_ja) }}
   </div>
 </article>

@@ -1,0 +1,26 @@
+<script>
+document.addEventListener('click',async event=>{
+  const button=event.target.closest('button.copy-reference');
+  if(!button)return;
+  const text=button.dataset.reference;
+  const panel=button.closest('article');
+  panel.querySelector('.manual-reference')?.remove();
+  try {
+    await navigator.clipboard.writeText(text);
+    button.textContent='Copied!';
+  } catch {
+    const box=document.createElement('textarea');
+    box.className='manual-reference';
+    box.setAttribute('aria-label','Citation text');
+    box.readOnly=true;
+    box.value=text;
+    box.rows=5;
+    panel.append(box);
+    box.focus();
+    box.select();
+    button.textContent='Press ⌘C or Ctrl+C';
+  }
+  clearTimeout(button.copyTimer);
+  button.copyTimer=setTimeout(()=>button.textContent='Cite',2200);
+});
+</script>

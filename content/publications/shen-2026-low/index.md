@@ -13,6 +13,7 @@ publishDate: '2026-09-06T23:37:47.122287Z'
 doi: "10.1016/j.soildyn.2026.110402"
 featured: true
 corresponding: "Shuling Hu"
+citation_detail: "208, 110402"
 publication_types:
 - article-journal
 publication: '*Soil Dynamics and Earthquake Engineering*'

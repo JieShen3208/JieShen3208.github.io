@@ -1,9 +1,55 @@
 - id: ai
-  title: AI for bridge engineering
-  summary: Using machine learning to guide design decisions and detect damage in bridge images.
-- id: testing
-  title: Real-time hybrid simulation
-  summary: Testing physical bearings in a simulated bridge to study their response to earthquakes.
+  short: Deep learning
+  title: Deep Learning for Bridge Engineering
+  summary: Can deep learning help engineers compare bridge designs as components age and temperatures change?
+  background: >-
+    A bridge design that limits earthquake damage when the bridge is new may perform differently after decades of service. Engineers need to compare designs across a range of temperatures and stages of deterioration.
+  challenge: >-
+    Each combination of design, temperature and material condition calls for another set of earthquake simulations. The computational cost limits how many alternatives engineers can explore.
+  research: >-
+    I am exploring whether deep learning can reproduce the results of detailed seismic simulations quickly enough to compare many design alternatives. My goal is to identify designs that balance seismic performance and life-cycle cost as bridge components age. Related work uses physics-guided machine learning to estimate bearing model parameters and image analysis to identify bridge damage.
+  project: Mitacs Accelerate · University of British Columbia · 2025–2027
 - id: risk
-  title: Seismic risk in cold regions
-  summary: Tracing how changes in bearing behaviour affect bridge damage and life-cycle costs.
+  short: Isolated bridges
+  title: Seismic Performance and Resilience of Isolated Bridges
+  summary: In one bridge case study, accounting for temperature increased the estimated annual loss from earthquakes by about 36%.
+  background: >-
+    After an earthquake, even a bridge that remains standing may be closed to traffic. For bridge owners, the cost of repairs and the time needed to restore service are central to evaluating the benefits of seismic isolation.
+  challenge: >-
+    Low temperatures can change how isolation bearings respond to shaking. An aftershock may then strike a bridge already damaged by the mainshock. Assessments based on a single earthquake at room temperature can miss both effects.
+  research: >-
+    I study how temperature affects the probability of damage to bridge piers and bearings during mainshock–aftershock sequences. I combine fragility curves with seismic hazard and repair cost estimates to evaluate risk and life-cycle cost. In one case study, accounting for temperature raised the estimated annual seismic loss by about 36%. My resilience research also examines how quickly bridges can reopen to traffic.
+  papers:
+    - [Mainshock–aftershock fragility, 10.1016/j.engstruct.2026.123595]
+    - [Seismic risk, 10.1016/j.engstruct.2025.121595]
+    - [Life-cycle costs, 10.1016/j.soildyn.2026.110402]
+- id: testing
+  short: Isolation bearings
+  title: Seismic Isolation Bearings
+  summary: In hybrid tests, both bearing types stiffened in the cold, while their equivalent damping changed relatively little.
+  background: >-
+    High-damping rubber bearings help protect bridges by deforming laterally and dissipating energy during earthquakes. Their stiffness and damping influence both the forces transmitted to the bridge and the displacement the bearings must accommodate.
+  challenge: >-
+    Rubber can stiffen in cold weather. As the bearing deforms repeatedly, it generates heat, and its properties can change during the earthquake itself. A model based only on the initial ambient temperature misses this evolution.
+  research: >-
+    I use real-time hybrid simulation to connect a physical bearing in the laboratory to a numerical bridge model. In tests on two types of rubber bearings, colder conditions increased equivalent stiffness but had a smaller effect on equivalent damping. I developed a multilayer model that tracks how heat spreads through the bearing and how the resulting temperature differences affect its force–displacement response.
+  papers:
+    - [Stiffness and damping, 10.2208/jscejj.23-13151]
+    - [Real-time hybrid tests, 10.1002/eqe.70002]
+    - [Rate-dependent model, 10.1061/JSENDH.STENG-13945]
+    - [Multilayer model, 10.1002/eqe.4054]
+- id: composites
+  short: Concrete members
+  title: Concrete Members with Composite Reinforcement
+  summary: In cyclic tests, shear walls with CFRP grids and engineered cementitious composites sustained greater deformation and dissipated more energy than walls without the composites.
+  background: >-
+    Carbon fibre–reinforced polymer (CFRP) grids offer a corrosion-resistant way to reinforce concrete. For use in seismic regions, engineers need to understand how walls and beams reinforced with these grids carry shear and deform as cracks develop.
+  challenge: >-
+    CFRP grids do not yield like steel. In a wall reinforced with both materials, the way they share load as cracks open and close affects how much deformation the wall can sustain before failure.
+  research: >-
+    I combine cyclic wall tests with numerical models to study how CFRP grids and steel share loads. In our tests, adding engineered cementitious composites (ECC) to grid-reinforced walls improved ductility and energy dissipation. I also study how ECC boundary elements affect damage near the wall base and how grid spacing influences shear strength in beams.
+  papers:
+    - [Cyclic wall tests, 10.1016/j.compstruct.2022.115938]
+    - [Beam shear tests, 10.1016/j.compstruct.2024.118552]
+    - [ECC wall tests, 10.1016/j.istruc.2025.109239]
+    - [ECC boundary elements, 10.1016/j.conbuildmat.2025.144132]

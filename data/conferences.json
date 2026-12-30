@@ -13,7 +13,7 @@
   {
     "year": 2026,
     "authors": "Jie Shen, S. Khan, M.S. Alam",
-    "title": "Intensity measure optimization of isolated bridges under mainshock -aftershock sequences with temperature variation",
+    "title": "Intensity measure optimization of isolated bridges under mainshock-aftershock sequences with temperature variation",
     "venue": "Vancouver, Canada, August 4-7. (2026). H10-4-506. (Peer-reviewed)",
     "accepted": false,
     "url": "",
@@ -34,7 +34,7 @@
   {
     "year": 2026,
     "authors": "Jie Shen, M.S. Alam, J. Dang, A. Igarashi",
-    "title": "Low-temperature real-time hybrid simulation of HDR bearings and fragility analysis of isolated bridges under mainshock -aftershock sequences",
+    "title": "Low-temperature real-time hybrid simulation of HDR bearings and fragility analysis of isolated bridges under mainshock-aftershock sequences",
     "venue": "Beijing, China, July 27-31. (2026). 302a-98.",
     "accepted": false,
     "url": "",
@@ -95,7 +95,7 @@
     "url": "",
     "start": "2025-09-01",
     "title_ja": "低温環境下でのスプリング拘束型鉛プラグ入り高減衰積層ゴム支承の実時間ハイブリッド実験",
-    "conference": "Japan Society of Civil Engineering (JSCE) Annual Meeting"
+    "conference": "80th Japan Society of Civil Engineers (JSCE) Annual Meeting"
   },
   {
     "year": 2025,
@@ -161,7 +161,8 @@
     "url": "https://doi.org/10.2749/manchester.2024.0904",
     "start": "2024-04-10",
     "format": "Oral presentation",
-    "conference": "IABSE Symposium Manchester 2024: Construction’s Role for a World in Emergency"
+    "conference": "IABSE Symposium Manchester 2024: Construction’s Role for a World in Emergency",
+    "doi": "10.2749/manchester.2024.0904"
   },
   {
     "year": 2023,
@@ -183,7 +184,7 @@
     "url": "",
     "start": "2023-09-14",
     "format": "Oral presentation",
-    "conference": "78th Japan Society of Civil Engineering (JSCE) Annual Meeting"
+    "conference": "78th Japan Society of Civil Engineers (JSCE) Annual Meeting"
   },
   {
     "year": 2023,

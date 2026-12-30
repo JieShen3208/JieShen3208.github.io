@@ -1,0 +1,34 @@
+{{- $names := slice -}}
+{{- range .authors -}}
+  {{- $words := split . " " -}}
+  {{- $last := sub (len $words) 1 -}}
+  {{- $initials := "" -}}
+  {{- range first $last $words -}}
+    {{- if strings.HasSuffix . "." -}}
+      {{- $initials = print $initials . -}}
+    {{- else -}}
+      {{- $initials = print $initials (substr . 0 1) "." -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $names = $names | append (printf "%s %s" $initials (index $words $last)) -}}
+{{- end -}}
+{{- $text := printf "%s, %s, " (delimit $names ", " | plainify | htmlUnescape) .title -}}
+{{- $doi := .doi -}}
+{{- if .journal -}}
+  {{- $journal := index site.Data.journal_abbreviations .journal | default .journal -}}
+  {{- $detail := split (.detail | default "") ", " -}}
+  {{- $vol := index $detail 0 -}}
+  {{- $text = printf "%s%s%s (%s)" $text $journal (cond (ne $vol "") (print " " $vol) "") .year -}}
+  {{- with index $detail 1 }}{{ $text = print $text " " . }}{{ end -}}
+{{- else -}}
+  {{- $venue := replaceRE " \\((Peer-reviewed|In Japanese|Excellent presentation award)\\)$" "" .venue -}}
+  {{- $venue = replace $venue (printf ". (%v)." .year) (printf ", %v." .year) -}}
+  {{- $venue = replace $venue ". " ", " -}}
+  {{- $venue = replace $venue "pp.904-912" "pp. 904–912" -}}
+  {{- $venue = replace $venue ", 27-32." ", pp. 27–32." -}}
+  {{- $text = printf "%sin: %s, %s" $text .conference (strings.TrimSuffix "." $venue) -}}
+{{- end -}}
+{{- if .japanese }}{{ $text = print $text " (in Japanese)" }}{{ end -}}
+{{- $text = print $text "." -}}
+{{- if $doi }}{{ $text = print $text " https://doi.org/" $doi }}{{ else if .url }}{{ $text = print $text " " .url }}{{ end -}}
+<button type="button" class="hb-attachment-link copy-reference" data-reference="{{ $text }}" title="Copy Elsevier-style reference as plain text" aria-live="polite">Cite</button>

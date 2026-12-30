@@ -48,5 +48,6 @@
       {{ partial "hooks/body-end/hbx-debug-export.html" . }}
       {{ partial "hooks/body-end/hbx-debug-hud.html" . }}
     {{ end }}
-  </body>
+  {{ if or .IsHome (eq .Section "publications") }}{{ partial "academic/copy-script.html" . }}{{ end }}
+</body>
 </html>

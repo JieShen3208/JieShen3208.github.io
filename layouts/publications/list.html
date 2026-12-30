@@ -27,7 +27,12 @@
             <h4 class="academic-paper-title">{{ .title }}{{ with .title_ja }} <span lang="ja">（{{ . }}）</span>{{ end }}</h4>
             <div class="academic-paper-authors">{{ range $i, $a := split .authors ", " }}{{ if $i }}, {{ end }}{{ if eq $a "Jie Shen" }}<strong class="font-bold">{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}</div>
             <div class="academic-paper-venue">{{ if and .accepted (not .format) }}<strong>Accepted · </strong>{{ end }}<em>{{ .conference }}</em>. {{ .venue }}</div>
-            {{ with .url }}<div class="academic-paper-links"><a class="hb-attachment-link" href="{{ . }}">Proceedings ↗</a></div>{{ end }}
+            <div class="academic-paper-links">
+              {{ $proceedings := .url }}
+              {{ with .doi }}{{ $proceedings = printf "https://doi.org/%s" . }}{{ end }}
+              {{ with $proceedings }}<a class="hb-attachment-link" target="_blank" rel="noopener noreferrer" href="{{ . }}">Proceedings ↗</a>{{ end }}
+              {{ partial "academic/citation.html" (dict "authors" (split .authors ", ") "title" .title "conference" .conference "venue" .venue "year" (int .year) "doi" .doi "url" .url "japanese" .title_ja) }}
+            </div>
           </article>
         {{ end }}
       </div>

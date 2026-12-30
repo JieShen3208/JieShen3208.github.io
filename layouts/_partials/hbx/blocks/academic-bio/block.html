@@ -1,6 +1,6 @@
 {{ $copy := .wcBlock.content }}
 {{ $me := index site.Data.authors $copy.username }}
-<article class="academic-page">
+<article class="academic-page biography-page">
   <h1>Biography</h1>
   {{ with $copy.intro }}{{ . | markdownify }}{{ end }}
   <h2>Experience</h2>
@@ -23,12 +23,23 @@
     {{ end }}
   </ul>
   {{ if $copy.show_awards }}
-  <h2>Honors &amp; Awards</h2>
+  <h2 id="honors">Honors &amp; Awards</h2>
   <ul class="career">
     {{ range $copy.awards }}
       <li>
-        <div class="period">{{ .date }}</div>
+        <div class="period">{{ .date }}{{ with .country }}<span class="award-country">{{ . }}</span>{{ end }}</div>
         <section><strong>{{ .title }}</strong><div>{{ .issuer }}</div></section>
+      </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+  {{ with $copy.activities }}
+  <h2 id="activities">Academic Activities</h2>
+  <ul class="career">
+    {{ range . }}
+      <li>
+        <div class="period">{{ .date }}</div>
+        <section><strong>{{ .event }}</strong><div class="activity-role">{{ .role }}</div>{{ with .detail }}<div class="activity-detail">{{ . }}</div>{{ end }}</section>
       </li>
     {{ end }}
   </ul>
