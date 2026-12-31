@@ -7,7 +7,7 @@
     <header><span class="topic-number" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span><h2>{{ .title }}</h2></header>
     <p>{{ .background }}</p>
     <p><strong>The challenge.</strong> {{ .challenge }}</p>
-    <p><strong>My research.</strong> {{ .research }}</p>
+    <p><strong>The approach.</strong> {{ .research }}</p>
     {{ with .project }}<div class="theme-notes"><strong>Current project</strong> {{ . }}</div>{{ end }}
     {{ with .papers }}<div class="theme-notes"><strong>Selected papers</strong>{{ range . }}<a target="_blank" rel="noopener noreferrer" href="https://doi.org/{{ index . 1 }}">{{ index . 0 }} ↗</a>{{ end }}</div>{{ end }}
   </section>

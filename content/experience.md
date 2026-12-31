@@ -7,11 +7,11 @@ sections:
     content:
       username: me
       intro: |
-        I am currently a Postdoctoral Fellow at the University of British Columbia, Canada, working with Prof. M. Shahria Alam. I combine machine learning, experimental testing and probabilistic performance assessment to study how environmental conditions affect the seismic resilience of bridges.
+        Jie Shen is a Postdoctoral Fellow at the University of British Columbia (UBC) in Canada, where he works with Prof. M. Shahria Alam. His current research explores how machine learning can help engineers compare bridge designs under extreme temperatures. A central question is how design choices affect earthquake damage, repair costs and the time needed to restore traffic.
 
-        Before joining UBC, I was a Postdoctoral Fellow at Saitama University, Japan, working with Prof. Ji Dang. I received my Ph.D. from Kyoto University, Japan, in 2024. Under the supervision of Prof. Akira Igarashi, I investigated the seismic performance of isolated bridges in cold regions.
+        Before joining UBC, Dr. Shen worked with Prof. Ji Dang as a Postdoctoral Fellow at Saitama University in Japan, where he used machine learning to identify damage in images of highway bridges. During his doctoral studies at Kyoto University under Prof. Akira Igarashi, he combined real-time hybrid testing and numerical modelling to study how low temperatures affect high-damping rubber bearings and the seismic response of isolated bridges.
 
-        I earned my master’s degree from Southeast University and my bachelor’s degree from Nanjing Forestry University, both in China. My earlier research focused on the seismic behaviour of concrete shear walls reinforced with carbon fibre grids and steel.
+        During his master’s studies at Southeast University in China, Dr. Shen worked with Prof. Zhen Huang on concrete shear walls reinforced with carbon fibre–reinforced polymer (CFRP) grids and steel. He used cyclic loading tests and numerical models to examine how the reinforcement affected wall strength and deformation capacity. He earned his bachelor’s degree at Nanjing Forestry University.
       show_awards: true
       awards:
         - date: Aug 2024
